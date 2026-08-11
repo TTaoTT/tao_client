@@ -1,0 +1,24 @@
+# PyInstaller 构建产物
+dist/
+build/epf_client/
+build_work/
+*.spec.bak
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 本机运行配置（含绝对路径，勿提交；使用 config/client.json.example 模板）
+client.json
+
+# 运行时状态文件
+config/sync_log.txt
+config/sync_snap.json
+*.log
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

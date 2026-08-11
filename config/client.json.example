@@ -1,0 +1,42 @@
+{
+  "fe": {
+    "gitUrl": "",
+    "branch": "main",
+    "localDir": "project/epf-admin-web",
+    "dir": ""
+  },
+  "be": {
+    "gitUrl": "",
+    "branch": "main",
+    "localDir": "project/epf-cloud2",
+    "dir": ""
+  },
+  "node": {
+    "version": "20.11.1",
+    "downloadMirror": "https://nodejs.org/dist",
+    "localDir": "runtime/node"
+  },
+  "jdk": {
+    "version": "17.0.10",
+    "downloadMirror": "",
+    "localDir": "runtime/jdk"
+  },
+  "maven": {
+    "version": "3.9.6",
+    "downloadMirror": "",
+    "localDir": "runtime/maven",
+    "path": ""
+  },
+  "modules": [],
+  "modulesDir": "modules",
+  "syncTargetFe": "project/epf-admin-web/src/modules",
+  "syncTargetBe": "project/epf-cloud2/epf-admin/modules",
+  "manifest": "modules.manifest.json",
+  "autoSync": true,
+  "beStartModule": "",
+  "beProfile": "",
+  "beStartMode": "mvn",
+  "beJarPath": "",
+  "fePort": 1010,
+  "bePort": 8085
+}
